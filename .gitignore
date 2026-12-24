@@ -1,0 +1,14 @@
+node_modules/
+dist/
+
+.env
+.env.*
+!.env.example
+
+backend/vendor/
+backend/storage/logs/*.log
+backend/public/storage
+
+.DS_Store
+.idea/
+.vscode/
